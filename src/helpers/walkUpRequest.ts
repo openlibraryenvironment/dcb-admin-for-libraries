@@ -40,6 +40,7 @@ export function buildWalkUpPayload(input: {
 // No release up to 9.1.0 sends these but DUPLICATE_REQUEST_ATTEMPT; there, getRequestError answers
 const WALK_UP_REFUSALS = [
 	"WALK_UP_SAME_LIBRARY",
+	"WALK_UP_SAME_SYSTEM",
 	"WALK_UP_ITEM_AGENCY_MISMATCH",
 	"WALK_UP_PICKUP_ELSEWHERE",
 	"WALK_UP_ITEM_ALREADY_REQUESTED",
