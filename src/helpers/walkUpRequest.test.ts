@@ -59,6 +59,15 @@ describe("walkUpRefusal", () => {
 		);
 	});
 
+	it("tells the desk to lend directly when the patron's library is on the item's library system", () => {
+		expect(walkUpRefusal(400, [{ code: "WALK_UP_SAME_SYSTEM" }], t)).toBe(
+			'requesting.quick_walk_up.errors.walk_up_same_system {"description":""}',
+		);
+		expect(enGB.requesting.quick_walk_up.errors.walk_up_same_system).toEqual(
+			expect.any(String),
+		);
+	});
+
 	it("passes the description to a walk-up refusal's message", () => {
 		expect(
 			walkUpRefusal(
